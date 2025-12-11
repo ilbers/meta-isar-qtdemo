@@ -9,7 +9,6 @@ DEBIAN_DEPENDS = " \
     openssh-sftp-server, \
     rsync, \
     htop, \
-    crda, \
     kbd, \
     console-data, \
 "
